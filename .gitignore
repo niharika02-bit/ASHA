@@ -1,0 +1,9 @@
+node_modules
+.next
+.env
+.env.local
+coverage
+.DS_Store
+backend-go/bin
+__pycache__
+.venv
